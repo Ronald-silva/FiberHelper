@@ -1,0 +1,8 @@
+{
+  "name": "FiberHelper Ronald",
+  "description": "Assistente offline-first para técnicos de fibra óptica Alares. Gerencie OS, fotos com timestamp, OCR de seriais e baixa de materiais de forma rápida e segura.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
